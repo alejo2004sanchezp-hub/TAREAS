@@ -1,5 +1,5 @@
 # TAREAS
-TAREAS EN CLASE
+
 LINK DEL VIDEO 
 https://drive.google.com/file/d/1K90AqFD5T3ErQpXthHkP53u4TAblVs40/view?usp=sharing
 
