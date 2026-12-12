@@ -32,7 +32,7 @@ Desarrollar un juego interactivo que permita aplicar los conocimientos de progra
 Se elaboraron diagramas de flujo para representar las funcionalidades y la lógica del programa.
 
 ## Video del proyecto
-
+https://drive.google.com/file/d/1E_AC5q__hyaiCn_ZCrPQr8qAepuqMqUA/view?usp=sharing
 
 ## Fecha
 
