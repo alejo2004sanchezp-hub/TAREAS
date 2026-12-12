@@ -34,11 +34,6 @@ Se elaboraron diagramas de flujo para representar las funcionalidades y la lógi
 ## Video del proyecto
 
 
-
-## Autor
-
-GERMAN ALEJANDRO SANCHEZ QUISHPE
-
 ## Fecha
 
 12 de diciembre de 2026
