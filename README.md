@@ -1,27 +1,47 @@
-# TAREAS
 
-LINK DEL VIDEO 
-https://drive.google.com/file/d/1K90AqFD5T3ErQpXthHkP53u4TAblVs40/view?usp=sharing
+# PROYECTO: PIEDRA, PAPEL O TIJERA
 
-# Piedra, Papel o Tijera
+## Descripción del proyecto
 
-## Descripcion del proyecto
+Este proyecto consiste en desarrollar un juego de Piedra, Papel o Tijera utilizando el lenguaje de programación Python.
 
-Este proyecto consiste en desarrollar un juego de Piedra, Papel o Tijera utilizando el lenguaje de programacion Python.
+El programa permite que el usuario juegue contra la computadora, seleccionando una de las tres opciones disponibles. La computadora realiza su elección de manera aleatoria y el sistema determina quién gana cada ronda.
 
-El programa permite al usuario seleccionar una de las tres opciones mediante un menu.
+## Objetivo del sistema
+
+Desarrollar un juego interactivo que permita aplicar los conocimientos de programación mediante el uso de condicionales, estructuras repetitivas y variables.
 
 ## Herramientas utilizadas
 
-- Lenguaje: Python
-- Editor de codigo: Visual Studio Code
-- Repositorio: GitHub
+- Lenguaje de programación: Python.
+- Editor de código: Visual Studio Code.
+- Repositorio: GitHub.
 
-## Avance del proyecto
+## Funcionalidades del sistema
 
-Se elaboraron los diagramas de flujo y se inicio la codificacion del programa.
+- Mostrar un menú con las opciones de piedra, papel y tijera.
+- Permitir al jugador seleccionar una opción.
+- Generar una elección aleatoria para la computadora.
+- Determinar si el jugador gana, pierde o empata.
+- Contabilizar victorias, derrotas y empates.
+- Permitir jugar varias rondas.
+- Mostrar el resultado final al terminar el juego.
 
-Actualmente, el sistema permite mostrar las opciones y recibir la seleccion del jugador.
+## Diagramas del proyecto
+
+Se elaboraron diagramas de flujo para representar las funcionalidades y la lógica del programa.
+
+## Video del proyecto
+
+
+
+## Autor
+
+GERMAN ALEJANDRO SANCHEZ QUISHPE
+
+## Fecha
+
+12 de diciembre de 2026
 
 ## Autor
 
